@@ -58,6 +58,16 @@ Banner area start
   background-size: 450px 100%;
   background-position: 92% bottom;
 }
+.banner_area .container {
+  display: flex;
+  justify-content: space-between;
+}
+.banner_area .image-area img {
+  width: 458px;
+  height: auto;
+  position: relative;
+  right: -200px;
+}
 .banner_area .text_area h2 {
   font-size: 58px;
 }
