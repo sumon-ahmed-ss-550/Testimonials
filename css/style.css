@@ -21,6 +21,12 @@ Basic css end here
 /*===========================================
 Header section start
 ============================================*/
+header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 1;
+}
 header .navbar .navbar-brand img {
   width: 180px;
 }
@@ -180,6 +186,7 @@ Card section start here
 ============================================*/
 .card_section {
   background-color: #faf9f6;
+  z-index: -1;
 }
 /*===========================================
 Card section end here
